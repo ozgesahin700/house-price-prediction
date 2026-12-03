@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ev Fiyat Tahmini</title>
+
+    <!-- CSS dosyamızı bağlıyoruz -->
+    <link rel="stylesheet" href="app.css">
+
+</head>
+
+
+<body>
+
+    <!-- Arka plan fotoğrafı -->
+    <div class="background"></div>
+
+
+    <!-- Ana içerik -->
+    <div class="container">
+
+        <form class="form">
+
+            <!-- Brüt alan -->
+            <div class="form-group">
+                <h1>EV FİYAT TAHMİNİ</h1>
+
+                <h2>Brüt Alan (Square Feet)</h2>
+
+                <input type="number" id="uiSqft" name="uiSqft" placeholder="Brüt alanı giriniz" value="1000" min="1"
+                    required>
+
+            </div>
+
+
+            <!-- Oda sayısı -->
+            <div class="form-group">
+
+                <h2>Oda Sayısı</h2>
+
+                <div class="switch-field">
+
+                    <input type="radio" id="radio-bhk-1" name="uiBHK" value="1">
+                    <label for="radio-bhk-1">1</label>
+
+
+                    <input type="radio" id="radio-bhk-2" name="uiBHK" value="2">
+                    <label for="radio-bhk-2">2</label>
+
+
+                    <input type="radio" id="radio-bhk-3" name="uiBHK" value="3" checked>
+                    <label for="radio-bhk-3">3</label>
+
+
+                    <input type="radio" id="radio-bhk-4" name="uiBHK" value="4">
+                    <label for="radio-bhk-4">4</label>
+
+
+                    <input type="radio" id="radio-bhk-5" name="uiBHK" value="5">
+                    <label for="radio-bhk-5">5</label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Banyo sayısı -->
+            <div class="form-group">
+
+                <h2>Banyo - Tuvalet Sayısı</h2>
+
+                <div class="switch-field">
+
+                    <input type="radio" id="radio-bath-1" name="uiBathrooms" value="1">
+                    <label for="radio-bath-1">1</label>
+
+
+                    <input type="radio" id="radio-bath-2" name="uiBathrooms" value="2">
+                    <label for="radio-bath-2">2</label>
+
+
+                    <input type="radio" id="radio-bath-3" name="uiBathrooms" value="3" checked>
+                    <label for="radio-bath-3">3</label>
+
+
+                    <input type="radio" id="radio-bath-4" name="uiBathrooms" value="4">
+                    <label for="radio-bath-4">4</label>
+
+
+                    <input type="radio" id="radio-bath-5" name="uiBathrooms" value="5">
+                    <label for="radio-bath-5">5</label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Konum seçimi -->
+            <div class="form-group">
+
+                <h2>Konum</h2>
+
+                <select class="location" name="location" id="uiLocations">
+
+                    <option value="" disabled selected>
+                        Konum seçiniz
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Tahmin butonu -->
+            <button class="submit" type="button" onclick="onClickedEstimatePrice()">
+
+                Tahmini Fiyat
+
+            </button>
+
+
+            <!-- Tahmini fiyat sonucu -->
+            <div id="uiEstimatedPrice" class="result">
+
+                <h2></h2>
+
+            </div>
+
+
+            <!-- Hata mesajı -->
+            <p id="errorMessage"></p>
+
+
+        </form>
+
+    </div>
+
+
+    <!-- JavaScript dosyamızı bağlıyoruz -->
+    <script src="app.js"></script>
+
+
+</body>
+
+</html>
